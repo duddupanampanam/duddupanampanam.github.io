@@ -67,9 +67,13 @@ Modes:
   - **Hero chips** (step 2c(d)): recomputed from the merged payload —
     total prints; % of ALL rows whose peak so far reached +30% / +50%
     (in-progress prints count at peak so far, as the chips' own labels
-    state); the Grade A+ record over the archive's A+ rows, whose `<b>`
-    numerator is the +50% hit count (the house convention, "15/17 at
-    +50%"; the label shows the +30% and +50% rates separately).
+    state); the Grade A+ record over the archive's **decided** A+ rows
+    only — the A+ chip counts DECIDED A+ prints only (rows with a scored
+    peak; pending prints are excluded from both numerator and
+    denominator — Bala's Dec 12 rule, re-affirmed Dec 14, 2026;
+    publisher fixed Dec 14). Among decided A+ rows the `<b>` numerator
+    is the +50% hit count (the house convention, "15/17 at +50%"; the
+    label shows the +30% and +50% rates separately).
   - **Data-counter strip** (step 2i): the three numbers are refreshed from
     `data-capture-ledger.json` + the live log. The strip counts the four
     pre-winner-first study components (year archive, SPX 0DTE backtest,
