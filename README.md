@@ -53,7 +53,11 @@ Modes:
   copied from the exported page's own cards. PENDING prints read
   "In progress / Still being tracked"; decided prints show the scored peak
   (`+53.5%`) with the archive's status vocabulary (Hit +50% / Hit +30% /
-  Closed).
+  Closed). Prints whose option expiry is before the build day
+  (America/Chicago) are excluded from the Alert section — expired cards
+  live in the archive, not the Alert section (Bala, Dec 15, 2026); a print
+  expiring on the build day stays, and an unparseable expiry keeps its
+  card with a printed warning.
 - `python3 publish.py --archive [--date YYYY-MM-DD]`
   Rebuilds the archive payload from the FULL validation log **merged** with
   the page's existing payload: log rows are regenerated from the log (fresh
