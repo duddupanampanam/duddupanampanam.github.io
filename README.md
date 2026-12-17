@@ -31,13 +31,6 @@ publisher.
 - `<!-- COUNTER:BEGIN -->` / `<!-- COUNTER:END -->` — wrap the two lines of
   the data-counter strip directly under the hero (nightly step 2i). Planted
   the same way on the first `--archive` run.
-- `<!-- LAB:BEGIN -->` / `<!-- LAB:END -->` — wrap the Paper Lab snapshot
-  inside `<div id="view-lab">` (the "🧪 Paper Lab" view tab, added Dec 15,
-  2026 with its nav button, view-switch branch, and a small lab-table CSS
-  block — a one-time structural edit, commit `0213dca`). Both publisher
-  modes rebuild this region from the Paper Engine's ledger (see below);
-  the shell around the markers (learning notice, section head, the spec's
-  intro line) is static page furniture the publisher never touches.
 
 ## publish.py
 
@@ -111,21 +104,6 @@ Both modes also restamp the "today only — <Weekday, Mon D, YYYY>" line
 above the Alert section with the rebuild date, since both rebuild that
 section.
 
-Both modes also rebuild the **Paper Lab region** from the Paper Engine's
-own ledger in the flow goal's hidden_files (`paper-engine-state.json`,
-`paper-engine-log.csv`, `paper-engine-intake-log.csv`), with every figure
-computed by the lab's own renderer — the publisher imports
-`paper-card.py`'s `build_snapshot`, so the tab is the lab's public daily
-card in page form and cannot drift from it: equity/total-P&L/pace chips
-(the pace line is the live-rulebook overlay pace against the $1,000/day
-goal, exactly as the card prints it), the Account Snapshot (including the
-reconciliation rule — a non-zero discrepancy prints as "Figures under
-review", never adjusted), completed trades with peaks, per-trade overlay
-lines and the Stop Judge running tally, still-open positions, and the
-not-taken (skipped / no-fill) record. The tab publishes no category of
-information the daily card does not already publish. If the lab files are
-missing or unreadable, the region is left as-is with a warning.
-
 Both modes rewrite the region(s) in place and `git add -A && git commit`
 with a timestamped message, printing what changed. Idempotent: no new data
 → byte-identical file → no commit. The script never pushes, never edits
@@ -173,13 +151,14 @@ Still remaining:
   region) and the publisher leaves it exactly as it is. The "today only"
   header date, by contrast, IS restamped by the publisher in both modes —
   it names the day the Alert section was rebuilt for.
-- Two prose mentions of the old 2,908 archive total remain as exported:
-  the archive panel's provenance paragraph ("…taking the total to
-  **2,908 prints**" — the 2,242 + 50 + 616 build arithmetic, true of the
-  day it describes) and a how-it-works list item ("2,908 prints and
-  growing, appended daily"). Both are narrative copy, not count displays;
-  the recompute owns the panel's count displays (heading, "Showing" line,
-  aria-label) and the hero chips, and those are what it restamps.
+- The prose mentions of the old 2,908 archive total (the archive
+  panel's provenance paragraph and a how-it-works list item) were
+  removed from the page on Dec 17, 2026, together with every
+  reference to the year of past data the page was originally
+  built from (header line, footer line, and related copy) and
+  the Paper Lab view; the publisher's count displays (heading,
+  "Showing" line, aria-label) and the hero chips remain the
+  recompute's own.
 - There is no born-A+ card in the exported Alert section to copy from (no
   A+ printed on export day), so the A+ card template mirrors the A card
   exactly with the grade label swapped — same badge class (`grade-a` is

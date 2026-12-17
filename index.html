@@ -1157,30 +1157,7 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
   @media (max-width:720px){.learning-notice{font-size:15.5px;padding:12px 14px}}
 </style>
 
-<style>
-  /* Paper Lab view (added Dec 15, 2026). The LAB region's content is
-     rendered by publish.py from the Paper Engine's ledger; these rules
-     only style that view's own tables and lines, in the page's palette. */
-  .lab-kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0 0 6px}
-  .lab-sub{color:var(--muted);font-size:13.5px;line-height:1.55;margin:6px 0 0}
-  .lab-snap p{margin:5px 0;color:var(--ink);font-size:14.5px;line-height:1.6}
-  .lab-snap p span{color:var(--muted)}
-  .lab-detail{color:var(--muted);font-size:13.5px;line-height:1.6;margin:8px 0 0}
-  .lab-detail strong{color:var(--ink)}
-  .ltable-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--surface);background-image:var(--glass);box-shadow:var(--shadow);margin-top:12px}
-  .ltable{width:100%;border-collapse:collapse;min-width:820px;font-size:13px}
-  .ltable thead th{background:rgba(212,175,55,.16);color:var(--gold-bright);font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;text-align:left;padding:10px 10px;border-bottom:1px solid var(--gold-deep);white-space:nowrap}
-  .ltable tbody td{padding:7px 10px;border-bottom:1px solid var(--line-soft);white-space:nowrap;color:var(--ink);vertical-align:middle}
-  .ltable tbody tr:last-child td{border-bottom:none}
-  .ltable tbody tr:nth-child(even) td{background:rgba(255,255,255,.025)}
-  .ltable tbody tr:hover td{background:var(--surface-2)}
-  .ltable .num{text-align:right;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
-  .ltable th.num{text-align:right}
-  .ltable .tk{font-weight:800;letter-spacing:-.01em}
-  .ltable .gain{color:var(--green)}
-  .ltable .loss{color:var(--red)}
-  @media (max-width:720px){ .ltable{font-size:12.5px} .ltable thead th{padding:9px 8px} .ltable tbody td{padding:6px 8px} }
-</style>
+
 </head>
 <body>
 <div class="wrap">
@@ -1190,13 +1167,11 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
     <button type="button" class="view-tab" id="tab-flow" aria-pressed="true">💰 Flow Alerts</button>
     <button type="button" class="view-tab" id="tab-events" aria-pressed="false">📅 Economic Events</button>
     <button type="button" class="view-tab" id="tab-results" aria-pressed="false">A+ Results</button>
-    <button type="button" class="view-tab" id="tab-lab" aria-pressed="false">🧪 Paper Lab</button>
   </nav>
   <div id="view-flow">
   <header class="hero">
     <div class="topbar">
       <div class="live"><span class="dot"></span> Live alert board — check daily for the A+ setup</div>
-      <div class="updated">Built from a full year of past data — Dec 8, 2025 to Dec 4, 2026</div>
     </div>
     <p class="learning-notice" role="note">Information only — a learning record. Please don't take any trades based on this.</p>
     <figure class="intro-video" style="margin-left:0;margin-right:0">
@@ -1363,7 +1338,7 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
 
   <section class="list todays-list" id="todaysList" aria-label="Today's alerts">
     <!-- ALERTS:BEGIN -->
-    <article class="card" data-type="call" data-premium="1.57" data-peak="">
+    <article class="card" data-type="call" data-premium="1.57" data-peak="10.3">
       <div class="datebox"><span>Dec</span><b>17</b></div>
       <div>
         <div class="mainline"><span class="ticker">MU</span><span class="badge call">CALL</span><span class="badge big">BEARISH</span><span class="badge grade-a">GRADE A+</span></div>
@@ -1371,7 +1346,7 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
         <p class="grade-line">Confidence: <strong>Grade A+</strong> (43/100) • Tag: BEARISH</p>
         <p class="posted">Posted: <span>Dec 17, 2026, 8:41 AM CT</span></p>
       </div>
-      <div class="right"><div class="label">Peak</div><div class="value">In progress</div><div class="status">Still being tracked</div></div>
+      <div class="right"><div class="label">Peak</div><div class="value">+10.3%</div><div class="status">Still being tracked</div></div>
     </article>
     <article class="card" data-type="call" data-premium="1.00" data-peak="5.0">
       <div class="datebox"><span>Dec</span><b>17</b></div>
@@ -1382,6 +1357,26 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
         <p class="posted">Posted: <span>Dec 17, 2026, 7:11 AM CT</span></p>
       </div>
       <div class="right"><div class="label">Peak</div><div class="value">+5.0%</div><div class="status">Still being tracked</div></div>
+    </article>
+    <article class="card" data-type="put" data-premium="1.38" data-peak="">
+      <div class="datebox"><span>Dec</span><b>17</b></div>
+      <div>
+        <div class="mainline"><span class="ticker">SPXW</span><span class="badge put">PUT</span><span class="badge big">BEARISH</span><span class="badge grade-a">GRADE A+</span></div>
+        <p class="details"><strong>$7135 strike</strong> • Exp Dec 17, 2026 • <span class="premium">$1.38M</span> premium • Option price at purchase: <strong>$33.00/share</strong> ($3,300 per contract)</p>
+        <p class="grade-line">Confidence: <strong>Grade A+</strong> (65/100) • Tag: BEARISH</p>
+        <p class="posted">Posted: <span>Dec 17, 2026</span></p>
+      </div>
+      <div class="right"><div class="label">Peak</div><div class="value">In progress</div><div class="status">Still being tracked</div></div>
+    </article>
+    <article class="card" data-type="call" data-premium="2.00" data-peak="">
+      <div class="datebox"><span>Dec</span><b>17</b></div>
+      <div>
+        <div class="mainline"><span class="ticker">META</span><span class="badge call">CALL</span><span class="badge big">NO_TAG</span><span class="badge grade-a">GRADE A</span></div>
+        <p class="details"><strong>$715 strike</strong> • Exp Dec 18, 2026 • <span class="premium">$2.00M</span> premium • Option price at purchase: <strong>$7.35/share</strong> ($735 per contract)</p>
+        <p class="grade-line">Confidence: <strong>Grade A</strong> (58/100) • Tag: NO_TAG</p>
+        <p class="posted">Posted: <span>Dec 17, 2026, 8:51 AM CT</span></p>
+      </div>
+      <div class="right"><div class="label">Peak</div><div class="value">In progress</div><div class="status">Still being tracked</div></div>
     </article>
     <!-- ALERTS:END -->
   </section>
@@ -1399,7 +1394,7 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
     <section class="grade-panel why-panel" style="margin-top:22px" aria-label="Why this page exists">
       <h2>Why this page exists</h2>
       <p><strong>Why:</strong> Every trading day, thousands of options trades flow through the market. Most are hedges, spreads, or noise — but a small number are real directional bets on a move happening soon. That flow is public, but buried. This page exists to run one system over that flood, identify the few setups that historically behaved differently — above all the A+ setup — and track what actually happened to each one.</p>
-      <p><strong>Why flow, and not the news?</strong> We do not rely on news, tips, analyst opinions, or predictions. By the time news is public, most of the move is already done — the people who knew placed their bets before it. The flow is that bet itself: real money, in size, on a contract with a deadline. And it is the one signal our own testing actually proved — across a full year of data, the flow patterns on this page separated winners from losers, while other popular beliefs (like "the bigger the bet, the better") did not. So we track the flow, and we let the live record on this page judge whether we are right.</p>
+      <p><strong>Why flow, and not the news?</strong> We do not rely on news, tips, analyst opinions, or predictions. By the time news is public, most of the move is already done — the people who knew placed their bets before it. The flow is that bet itself: real money, in size, on a contract with a deadline. So we track the flow, and we let the live record on this page judge whether we are right.</p>
       <p><strong>What we do:</strong> We run one system over the flow, identify the A+ setup, and follow one simple question for each alert: did the contract's price rise at least 30% (and 50%) at its peak after the alert? We record the result either way — win or lose.</p>
       <p><strong>Our goal:</strong> Run this as an honest 6-month public test, from November 2026 to April 2027. The aim is to find out whether the A+ setup really does beat the average, using live results, not just backtests (tests run on past data). Only the A+ setup triggers an alert here. If the live record proves the system wrong, the numbers on this page will show that too.</p>
       <p><strong>Words used on this page:</strong> A <strong>print</strong> is one options trade recorded in the flow — its strike price and expiry are shown with each alert. <strong>Open interest</strong> is how many of a contract other traders already hold. <strong>Grade A+</strong> is the top grade. <strong>Grade A</strong> is the next tier down.</p>
@@ -1509,7 +1504,7 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
 
   <section class="grade-panel" style="margin-top:26px" aria-label="Our grading system">
     <h2>Our grading system</h2>
-    <p>Alerts are graded by our proprietary system, refined over a full year of tracked data. Grades and results are published here; the grading method is not.</p>
+    <p>Alerts are graded by our proprietary system. Grades and results are published here; the grading method is not.</p>
   </section>
 
   <div class="section-head" id="alerts">
@@ -1624,7 +1619,7 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
 
   <section class="grade-panel validation-panel" aria-label="Archive — all prints">
     <h2>Archive — 6,435 prints and growing</h2>
-    <p>This table is the archive — the single list every graded print ends up in. It began as the year of validation — <strong>2,242 prints of $3M or more, Dec 8, 2025 to Dec 4, 2026</strong> — and it is now <strong>appended daily</strong>: the 50 live prints of $1M or more from Dec 7–8 and the 616 graded prints from Dec 9 are merged in at the top, newest first, taking the total to <strong>2,908 prints</strong>. Each day, that day’s Grade A and A+ prints show in Today’s alerts above while the day is live, then roll down into this archive when the day is done. Use the filters to check any grade, any A-setup, any ticker, or any month yourself. <strong>Peak %</strong> is the best gain the contract reached after the print. <strong>+30% / +50%</strong> show whether it reached that gain. Dec 8’s Interesting Flow peaks are estimates, and prints still being graded or scored show <strong>—</strong> until their grade and peak are known. The <strong>Status</strong> column shows where each print stands: <strong>IN PROGRESS</strong> means the contract has not expired yet, so it is still being tracked and its peak can still change; once the contract expires, the row shows its final outcome — <strong>Hit +30%</strong>, <strong>Hit +50%</strong>, or <strong>Closed</strong>.</p>
+    <p>This table is the archive — the single list every graded print ends up in. It is now <strong>appended daily</strong>. Each day, that day’s Grade A and A+ prints show in Today’s alerts above while the day is live, then roll down into this archive when the day is done. Use the filters to check any grade, any A-setup, any ticker, or any month yourself. <strong>Peak %</strong> is the best gain the contract reached after the print. <strong>+30% / +50%</strong> show whether it reached that gain. Dec 8’s Interesting Flow peaks are estimates, and prints still being graded or scored show <strong>—</strong> until their grade and peak are known. The <strong>Status</strong> column shows where each print stands: <strong>IN PROGRESS</strong> means the contract has not expired yet, so it is still being tracked and its peak can still change; once the contract expires, the row shows its final outcome — <strong>Hit +30%</strong>, <strong>Hit +50%</strong>, or <strong>Closed</strong>.</p>
     <div class="v-filters" role="group" aria-label="Filter validation data">
       <div class="v-field">
         <label for="vGrade">v4 Grade</label>
@@ -1708,11 +1703,11 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
   <div class="grid2">
     <div class="panel">
       <h3>About this list</h3>
-      <p>The examples on this page are 10 Grade A+ prints from the year of past data behind this page — spread across the year from January to December. Each day’s Grade A and A+ prints appear in Today’s alerts at the top while the day is live; when the day ends, they roll into the archive below.</p>
+      <p>The examples on this page are 10 Grade A+ prints. Each day’s Grade A and A+ prints appear in Today’s alerts at the top while the day is live; when the day ends, they roll into the archive below.</p>
       <ul>
         <li><strong>What to look for daily: Grade A+</strong> — it is the only grade that triggers an alarm.</li>
         <li><strong>Next tier: Grade A</strong> — the next tier down.</li>
-        <li><strong>Everything else is logged silently</strong> — every graded print lands in the single archive table below (2,908 prints and growing, appended daily) for checking, but it does not trigger an alarm.</li>
+        <li><strong>Everything else is logged silently</strong> — every graded print lands in the single archive table below (appended daily) for checking, but it does not trigger an alarm.</li>
         <li><strong>Check the peak yourself</strong> — every alert shows date, strike, and expiry so you can check it on your own charts.</li>
       </ul>
       <p style="margin-top:12px">Bookmark this page and check it daily — if a new Grade A or A+ print is detected today, it will appear in Today’s alerts at the top.</p>
@@ -2264,72 +2259,10 @@ button.backlink{cursor:pointer;font:inherit;text-align:left}
     </div>
   </div><!-- /#view-results -->
 
-  <div id="view-lab" hidden>
-    <p class="learning-notice" role="note">Information only — a learning record. Please don't take any trades based on this.</p>
-    <div class="section-head" style="margin-top:26px">
-      <div>
-        <div class="eyebrow">Paper trading record</div>
-        <h2>Paper Lab</h2>
-        <p>The Paper Lab trades our public A+ alerts with paper money and posts every result here daily — wins and failures in the same detail. Let the records speak themselves.</p>
-      </div>
-    </div>
-    <!-- LAB:BEGIN -->
-    <section class="grade-panel" aria-label="Paper Lab — snapshot" style="margin-top:22px">
-      <p class="lab-kicker">Paper Trading Record</p>
-      <h2>Paper Engine — Day 3 · Mode: LEDGER</h2>
-      <p class="lab-sub">Snapshot as of 2026-12-16 15:34 CT — rendered from the Paper Engine’s own ledger, the same record its daily card is drawn from. The lab takes every public A+ alert with paper money, executes no stops, and records each position’s full path; the “live rulebook applied” figures are a computed overlay on those same paths, never a second set of books.</p>
-      <div class="stats" style="margin:18px 0 6px">
-      <div class="stat"><b>$110,922.00</b><span>Paper equity — Day 3 of the record · Mode: LEDGER</span></div>
-      <div class="stat"><b>+$10,922.00</b><span>Total P&L since Day 1 (Dec 14, 2026) · starting balance $100,000.00</span></div>
-      <div class="stat"><b>-$26.73/day</b><span>Pace to date with the live rulebook applied, against the $1,000.00/day goal line · Lab (no stops) pace: +$3,640.67/day</span></div>
-      <div class="stat"><b>3 trades</b><span>1 win · 0 losses · 2 open</span></div>
-      </div>
-      <h3>Account Snapshot</h3>
-      <div class="lab-snap">
-        <p>Starting balance: <strong>$100,000.00</strong> (fixed)</p>
-        <p>Equity: <strong>$110,922.00</strong> · <span>Cash:</span> $104,106.00 · <span>Open positions value:</span> $6,816.00</p>
-        <p>Realized P&L: <strong>+$9,826.00</strong> total · <span>Unrealized:</span> +$1,096.00 · <span>Total P&L:</span> +$10,922.00</p>
-        <p>Peak equity: $111,285.00 · <span>Drawdown:</span> -$363.00 (-0.33%)</p>
-        <p>With the live rulebook applied (computed overlay): <span>realized</span> -$1,176.20 · <span>unrealized</span> +$1,096.00 · <span>equity-equivalent</span> $99,919.80</p>
-        <p>Open positions: 2 · <span>Premium deployed:</span> $5,720.00</p>
-        <p>Kill switch: armed <span>(day realized low +$0.00; line at -$3,000.00 — reported, never enforced in the lab)</span></p>
-        <p>Distance to circuit breaker (-$10,000.00): $20,922.00</p>
-      </div>
-    </section>
-    <section class="grade-panel" aria-label="Paper Lab — completed trades" style="margin-top:22px">
-      <h3>Completed trades — the full path, peaks included</h3>
-      <div class="ltable-wrap"><table class="ltable" aria-label="Paper Lab completed trades">
-        <thead><tr><th>Closed</th><th>Contract</th><th>Expiry</th><th class="num">Entry</th><th class="num">Exit</th><th>Reason</th><th class="num">Peak</th><th class="num">P&amp;L</th><th class="num">P&amp;L %</th></tr></thead><tbody>
-          <tr><td>Dec 14, 2026</td><td class="tk">SPXW 7050P</td><td>Dec 14, 2026</td><td class="num">$12.30</td><td class="num">$61.43</td><td>CLOCK</td><td class="num">+399.4%</td><td class="num gain">+$9,826.00</td><td class="num gain">+399.4%</td></tr>
-        </tbody></table></div>
-      <p class="lab-detail">SPXW 7050P — with the live rulebook applied: STOP @ $6.42 → -$1,176.20. Stop Judge: dipped to -88.6% (2026-12-14 10:18), peaked +399.4%, closed +399.4% — the stop would have KILLED $11,002.20.</p>
-      <p class="lab-detail"><strong>Stop Judge — running tally since Day 1:</strong> the 51% trailing stop (study median), judged on 1 trade: saved $0.00 · killed $11,002.20 · no difference on 0 trades.</p>
-    </section>
-    <section class="grade-panel" aria-label="Paper Lab — open positions" style="margin-top:22px">
-      <h3>Still open</h3>
-      <div class="ltable-wrap"><table class="ltable" aria-label="Paper Lab open positions">
-        <thead><tr><th>Contract</th><th>Expiry</th><th class="num">Contracts</th><th class="num">Entry</th><th class="num">Mark</th><th class="num">Running</th><th class="num">Day</th><th class="num">Overlay stop</th></tr></thead><tbody>
-          <tr><td class="tk">MU 800C</td><td>Dec 18, 2026</td><td class="num">1</td><td class="num">$29.90</td><td class="num">$36.14</td><td class="num gain">+20.9%</td><td class="num">0</td><td class="num">$18.62</td></tr>
-          <tr><td class="tk">MU 805C</td><td>Dec 18, 2026</td><td class="num">1</td><td class="num">$27.30</td><td class="num">$32.02</td><td class="num gain">+17.3%</td><td class="num">0</td><td class="num">$17.27</td></tr>
-        </tbody></table></div>
-    </section>
-    <section class="grade-panel" aria-label="Paper Lab — not taken" style="margin-top:22px">
-      <h3>Not taken — every A+ the lab did not trade, and why</h3>
-      <div class="ltable-wrap"><table class="ltable" aria-label="Paper Lab not-taken record">
-        <thead><tr><th>Date</th><th>Contract</th><th>Expiry</th><th>Outcome</th><th>Reason</th></tr></thead><tbody>
-          <tr><td>Dec 16, 2026</td><td class="tk">MU 800</td><td>Dec 18, 2026</td><td>NO FILL</td><td>no fill in window (price ran past print x 1.05)</td></tr>
-          <tr><td>Dec 15, 2026</td><td class="tk">SPXW 7640</td><td>Dec 15, 2026</td><td>SKIPPED</td><td>1 contract over budget</td></tr>
-          <tr><td>Dec 14, 2026</td><td class="tk">SPXW 7630</td><td>Dec 14, 2026</td><td>SKIPPED</td><td>1 contract over budget</td></tr>
-          <tr><td>Dec 14, 2026</td><td class="tk">SPXW 7100</td><td>Dec 14, 2026</td><td>SKIPPED</td><td>1 contract over budget</td></tr>
-        </tbody></table></div>
-      <p class="lab-detail">Paper trading — no real money. Every trade traces to a public A+ alert on this page.</p>
-    </section>
-  <!-- LAB:END -->
-  </div><!-- /#view-lab -->
+  
 
   <footer>
     <span>Duddu Panam Panam</span>
-    <span>Tested on past data: Dec 8, 2025 to Dec 4, 2026 • 2,242 prints over $3M</span>
     <span>© 2026 Duddu Panam Panam by Balakrishnan Ramasamy. All rights reserved.</span>
   </footer>
 </div>
@@ -3050,32 +2983,26 @@ render("all");
     var flow = document.getElementById('view-flow');
     var events = document.getElementById('view-events');
     var results = document.getElementById('view-results');
-    var lab = document.getElementById('view-lab');
     var tabFlow = document.getElementById('tab-flow');
     var tabEvents = document.getElementById('tab-events');
     var tabResults = document.getElementById('tab-results');
-    var tabLab = document.getElementById('tab-lab');
     function show(which){
       flow.hidden = which !== 'flow';
       events.hidden = which !== 'events';
       results.hidden = which !== 'results';
-      lab.hidden = which !== 'lab';
       tabFlow.setAttribute('aria-pressed', String(which === 'flow'));
       tabEvents.setAttribute('aria-pressed', String(which === 'events'));
       tabResults.setAttribute('aria-pressed', String(which === 'results'));
-      tabLab.setAttribute('aria-pressed', String(which === 'lab'));
       try{ history.replaceState(null, '', which === 'flow' ? '#flow' : '#' + which); }catch(e){}
       window.scrollTo({top:0, behavior:'smooth'});
     }
     tabFlow.addEventListener('click', function(){ show('flow'); });
     tabEvents.addEventListener('click', function(){ show('events'); });
     tabResults.addEventListener('click', function(){ show('results'); });
-    tabLab.addEventListener('click', function(){ show('lab'); });
     document.querySelectorAll('[data-goto-events]').forEach(function(el){ el.addEventListener('click', function(){ show('events'); }); });
     document.querySelectorAll('[data-goto-flow]').forEach(function(el){ el.addEventListener('click', function(){ show('flow'); }); });
     if(location.hash === '#events'){ show('events'); }
     if(location.hash === '#results'){ show('results'); }
-    if(location.hash === '#lab'){ show('lab'); }
   })();
 </script>
 <script>
